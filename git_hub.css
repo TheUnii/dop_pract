@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Calibri', sans-serif;
+    background-color: black;
+}
+
+main{
+    width: 900px;
+    min-height: 300px;
+    background-color: white;
+    margin: 40px auto;
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+
+.ava{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 30px;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: cadetblue;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    background-color: rgb(76, 129, 131);
+}
+
+button:active{
+    background-color: rgb(55, 94, 95);
+}
+
+table{
+    border-collapse: collapse;
+}
+
+.search{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+input{
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: 1px solid rgb(57, 55, 55);
+}
